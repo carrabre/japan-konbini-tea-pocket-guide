@@ -1,0 +1,102 @@
+# Japan Konbini & Vending Machine Tea Pocket Guide
+
+[![Release v1.0.0](https://img.shields.io/github/v/release/carrabre/japan-konbini-tea-pocket-guide?label=Download%20Lockscreen%20%26%20PDF&color=2e4427)](https://github.com/carrabre/japan-konbini-tea-pocket-guide/releases/latest)
+[![Bottles: 13 Verified](https://img.shields.io/badge/bottles-13%20verified%20PET%20teas-48663b)](#verified-konbini-bottles)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-informational)](LICENSE)
+
+A crisp, offline-ready cheat sheet for reading Japanese convenience store (7-Eleven, Lawson, FamilyMart) and vending-machine PET tea bottles in seconds — spot **unsweetened (`無糖`)**, **caffeine-free (`カフェインゼロ` / `麦茶`)**, **strong (`濃茶`)**, **roasted (`ほうじ茶`)**, and **hot orange cap vs. cold blue/clear cap** bottles without guessing.
+
+- **Phone Lock-Screen Cheat Sheet (`1080×1920` PNG, top clock safe-zone):** [`japan-konbini-tea-lockscreen.png`](https://github.com/carrabre/japan-konbini-tea-pocket-guide/releases/latest/download/japan-konbini-tea-lockscreen.png)
+- **1-Page Printable Pocket Card (US Letter PDF, center-fold friendly):** [`japan-konbini-tea-pocket-card.pdf`](https://github.com/carrabre/japan-konbini-tea-pocket-guide/releases/latest/download/japan-konbini-tea-pocket-card.pdf)
+- **Full Illustrated Bottled Tea Guide:** [Japanese Bottled Tea Guide — Prefectures](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)
+- **Decode Any Japanese Tea Label:** [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **Practice Label Kanji:** [Daily Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **Study Offline with Anki (91 Cards):** [`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)
+
+---
+
+## Preview — Phone Lock-Screen Cheat Sheet (`1080×1920`)
+
+Designed with a clean top safe-zone (`y: 0–340 px`) for the iPhone/Android lock-screen clock and date, plus a centered footer URL clear of lock-screen corner buttons.
+
+<p align="center">
+  <img src="dist/japan-konbini-tea-lockscreen.png" alt="Japan Konbini and Vending Machine Tea Lock-Screen Cheat Sheet" width="420" />
+</p>
+
+---
+
+## Essential Konbini Bottle Kanji Cheat Table
+
+| Kanji / Label | Reading | Meaning | Konbini & Vending Tip |
+| --- | --- | --- | --- |
+| **無糖** | *Mutō* (むとう) | **Unsweetened** | Zero sugar added — standard for Japanese green, barley, and oolong PET bottles. |
+| **カフェインゼロ** | *Kafein zero* | **Caffeine-Free** | Labeled `0 mg` or `<1 mg / 100 ml` (e.g., Kirin Namacha Caffeine Free, Oi Ocha Caffeine Zero). |
+| **濃茶 / 濃い茶** | *Koicha* (こいちゃ) | **Strong / Bold** | Higher catechins and caffeine (e.g., Oi Ocha Koi-cha: `20 mg / 100 ml`, `~120 mg / 600 ml`). |
+| **ほうじ茶** | *Hojicha* (ほうじちゃ) | **Roasted Green Tea** | Toasty amber tea — **NOT caffeine-free**! Bottled Oi Ocha Hojicha lists `13 mg / 100 ml` (`~78 mg`). |
+| **麦茶 / むぎ茶** | *Mugicha* (むぎちゃ) | **Barley Tea (0 mg)** | Roasted barley grain infusion (not *Camellia sinensis*). Easiest naturally `0 mg` bottle anywhere in Japan. |
+| **玄米茶** | *Genmaicha* (げんまいちゃ) | **Brown Rice Tea** | Green tea + toasted rice — lowest caffeine among standard green tea bottles (`5 mg / 100 ml`, `~30 mg`). |
+| **抹茶入り** | *Matcha-iri* (まっちゃいり) | **Matcha-Added** | Leaf tea blended with matcha for fuller body and slight natural cloudiness (e.g., Ayataka, Koi-cha). |
+| **100ml当たり** | *Hyaku miririttoru atari* | **Per 100 ml** | Japanese nutrition panels report caffeine per 100 ml — multiply by **6** for a standard 600 ml bottle. |
+
+---
+
+## Hot vs. Cold Cap & Vending Cue
+
+- **HOT — Orange Cap (`あったか〜い`, red/orange vending button):** Heated PET bottles in konbini warmers and street vending machines (~55°C), widely stocked in cooler months.
+- **COLD — Blue / Clear / Standard Cap (`つめた〜い`, blue vending button):** Chilled PET bottles in cold cases and vending machines year-round.
+
+---
+
+## Verified Konbini Bottles
+
+All 13 bottles below are verified **unsweetened (`無糖`)** and exported cleanly in [`data/konbini-teas.json`](data/konbini-teas.json) and [`data/konbini-teas.csv`](data/konbini-teas.csv).
+
+| Bottle | Japanese Label | Maker | Size | Verified Caffeine | Temp |
+| --- | --- | --- | --- | --- | --- |
+| **Oi Ocha Green Tea** | お～いお茶 緑茶 | Ito En | 600 ml | 13 mg / 100 ml (~78 mg / bottle) | Hot & Cold |
+| **Oi Ocha Koi-cha (Bold)** | お～いお茶 濃い茶 | Ito En | 600 ml | 20 mg / 100 ml (~120 mg / bottle) | Hot & Cold |
+| **Ayataka Green Tea** | 綾鷹 | Coca-Cola Japan | 525 ml / 650 ml | Contains caffeine (read bottle label) | Hot & Cold |
+| **Ayataka Mineral Green Tea** | 綾鷹 ミネラル緑茶 | Coca-Cola Japan | 525 ml or 650 ml | 7 mg / 100 ml (~36.8 mg or ~45.5 mg) | Cold only |
+| **Iyemon Green Tea** | 伊右衛門 | Suntory | 600 ml | Contains caffeine (read bottle label) | Hot & Cold |
+| **Kirin Namacha** | キリン 生茶 | Kirin | 600 ml konbini / 555 ml vending | 10 mg / 100 ml (~60 mg / 600 ml) | Hot & Cold |
+| **Kirin Namacha Caffeine Free** | 生茶 カフェインゼロ | Kirin | 430 ml | **0 mg** (labeled caffeine zero) | Cold only |
+| **Oi Ocha Caffeine Zero** | お～いお茶 カフェインゼロ | Ito En | 470 ml | **Listed 0 g** (<1 mg / 100 ml) | Cold only |
+| **Oi Ocha Hojicha** | お～いお茶 ほうじ茶 | Ito En | 600 ml | 13 mg / 100 ml (~78 mg / bottle) | Hot & Cold |
+| **Oi Ocha Genmaicha** | お～いお茶 玄米茶 | Ito En | 600 ml | 5 mg / 100 ml (~30 mg / bottle) | Hot & Cold |
+| **Kenko Mineral Mugicha** | 健康ミネラルむぎ茶 | Ito En | 650 ml | **0 mg** (naturally caffeine-free barley) | Hot & Cold |
+| **Okinawa Pokka Sanpin Tea** | 沖縄ポッカ さんぴん茶 | Pokka Sapporo | 600 ml | 15 mg / 100 ml (~90 mg / bottle) | Cold only |
+| **Ito En Oolong Tea** | 伊藤園 烏龍茶 | Ito En | 500 ml | 12 mg / 100 ml (~60 mg / bottle) | Hot & Cold |
+
+---
+
+## Machine-Readable Data
+
+- [`data/konbini-teas.json`](data/konbini-teas.json) — Structured JSON with all 13 verified bottles, 7 kanji badges, cap cues, and source references.
+- [`data/konbini-teas.csv`](data/konbini-teas.csv) — UTF-8 (BOM) RFC 4180 CSV ready for Excel, Google Sheets, Notion, or travel notes.
+
+---
+
+## Rebuilding & Verifying from Source
+
+Requires [Bun](https://bun.sh) and Japanese system fonts (e.g., Hiragino Sans / Hiragino Mincho ProN on macOS).
+
+```bash
+bun install
+bun run build   # Generates dist/japan-konbini-tea-lockscreen.png & dist/japan-konbini-tea-pocket-card.pdf
+bun run verify  # Verifies JSON/CSV counts, PNG dimensions (1080x1920), and pdf-lib PDF reloadability
+```
+
+---
+
+## Related Japanese Tea Resources
+
+- **[Japanese Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)** — Interactive filterable konbini bottle directory & caffeine breakdown.
+- **[Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)** — Paste or type any tea tin kanji, blend, ingredient line, or Reiwa date stamp.
+- **[Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)** — Quick browser practice before your trip.
+- **[Japanese Tea Kanji Anki Deck (`carrabre/japanese-tea-kanji-anki`)](https://github.com/carrabre/japanese-tea-kanji-anki)** — 91-card `.apkg` deck for supermarket pouches, regional seals, and tea styles.
+
+---
+
+## License
+
+Released under **[Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE)**. You are free to share, print, and adapt these guides with attribution to [Prefectures Tea](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide).

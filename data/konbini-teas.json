@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-18",
+  "license": "CC-BY-4.0",
+  "sourceUrl": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide",
+  "relatedTools": {
+    "bottledTeaGuide": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide",
+    "labelDecoder": "https://www.prefecturestea.com/japanese-tea-label-decoder",
+    "labelQuiz": "https://www.prefecturestea.com/japanese-tea-label-quiz",
+    "ankiDeckRepo": "https://github.com/carrabre/japanese-tea-kanji-anki"
+  },
+  "vendingCapCues": {
+    "hot": {
+      "capColor": "Orange cap",
+      "vendingButton": "Red / Orange button (あったか〜い)",
+      "note": "Heated PET bottles in konbini warmers & vending machines (~55°C)."
+    },
+    "cold": {
+      "capColor": "Blue / Clear / White / Green cap",
+      "vendingButton": "Blue button (つめた〜い)",
+      "note": "Chilled PET bottles in cold cases & vending machines year-round."
+    }
+  },
+  "filterOptions": [
+    {
+      "key": "unsweetened",
+      "label": "Unsweetened",
+      "kanji": "無糖"
+    },
+    {
+      "key": "caffeineFree",
+      "label": "Caffeine-Free",
+      "kanji": "カフェインゼロ"
+    },
+    {
+      "key": "roasted",
+      "label": "Roasted (Hojicha)",
+      "kanji": "ほうじ茶"
+    },
+    {
+      "key": "matchaAdded",
+      "label": "Matcha-Added",
+      "kanji": "抹茶入り"
+    }
+  ],
+  "kanjiBadges": [
+    {
+      "kanji": "無糖",
+      "reading": "むとう",
+      "romaji": "Mutō",
+      "meaning": "Unsweetened",
+      "shortNote": "Zero sugar added — standard for green, barley & oolong PET bottles",
+      "source": "lib/konbini-bottles.ts (KONBINI_FILTER_OPTIONS)"
+    },
+    {
+      "kanji": "カフェインゼロ",
+      "reading": "かふぇいんぜろ",
+      "romaji": "Kafein zero",
+      "meaning": "Caffeine-Free",
+      "shortNote": "0 mg or <1 mg/100 ml labeled caffeine zero",
+      "source": "lib/konbini-bottles.ts (KONBINI_FILTER_OPTIONS)"
+    },
+    {
+      "kanji": "濃茶",
+      "altKanji": "濃い茶",
+      "reading": "こいちゃ",
+      "romaji": "Koicha",
+      "meaning": "Strong / Bold",
+      "shortNote": "Higher catechins & caffeine (e.g., Oi Ocha Koi-cha: ~120 mg / 600 ml)",
+      "source": "lib/konbini-bottles.ts (oi-ocha-koicha)"
+    },
+    {
+      "kanji": "ほうじ茶",
+      "reading": "ほうじちゃ",
+      "romaji": "Hojicha",
+      "meaning": "Roasted Green Tea",
+      "shortNote": "Toasty roasted leaf — NOT caffeine-free (~78 mg / 600 ml bottle)",
+      "source": "lib/konbini-bottles.ts & lib/tea-label-decoder.ts (hojicha)"
+    },
+    {
+      "kanji": "麦茶",
+      "altKanji": "むぎ茶",
+      "reading": "むぎちゃ",
+      "romaji": "Mugicha",
+      "meaning": "Barley Tea (0 mg)",
+      "shortNote": "Naturally 0 mg roasted barley grain — easiest caffeine-free bottle",
+      "source": "lib/konbini-bottles.ts & lib/tea-label-decoder.ts (mugicha)"
+    },
+    {
+      "kanji": "玄米茶",
+      "reading": "げんまいちゃ",
+      "romaji": "Genmaicha",
+      "meaning": "Brown Rice Tea",
+      "shortNote": "Green tea + toasted rice — lowest caffeine green tea (~30 mg / 600 ml)",
+      "source": "lib/konbini-bottles.ts & lib/tea-label-decoder.ts (genmaicha)"
+    },
+    {
+      "kanji": "抹茶入り",
+      "reading": "まっちゃいり",
+      "romaji": "Matcha-iri",
+      "meaning": "Matcha-Added",
+      "shortNote": "Leaf green tea blended with matcha for richer color & fuller body",
+      "source": "lib/konbini-bottles.ts & lib/tea-label-decoder.ts (matcha / blendExamples)"
+    }
+  ],
+  "bottleCount": 13,
+  "bottles": [
+    {
+      "id": "oi-ocha-green",
+      "name": "Oi Ocha Green Tea",
+      "japaneseName": "お～いお茶 緑茶",
+      "maker": "Ito En",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "13 mg / 100 ml (~78 mg / bottle)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Green tea (Japan), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "緑茶",
+          "meaning": "Green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "green",
+      "note": "Japan’s benchmark unsweetened PET green tea (40 mg catechins/100 ml). Sold chilled year-round and in orange-cap hot bottles in colder months."
+    },
+    {
+      "id": "oi-ocha-koicha",
+      "name": "Oi Ocha Koi-cha (Bold)",
+      "japaneseName": "お～いお茶 濃い茶",
+      "maker": "Ito En",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "20 mg / 100 ml (~120 mg / bottle)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Green tea, matcha (Japan), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "濃い茶",
+          "meaning": "Strong / bold tea"
+        },
+        {
+          "kanji": "抹茶",
+          "meaning": "Matcha added"
+        },
+        {
+          "kanji": "機能性表示食品",
+          "meaning": "Function claim"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": true,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "koi-cha",
+      "note": "Darker green label with added matcha and 340 mg gallate-type catechins per 1,200 ml daily serving."
+    },
+    {
+      "id": "ayataka-standard",
+      "name": "Ayataka Green Tea",
+      "japaneseName": "綾鷹",
+      "maker": "Coca-Cola Japan",
+      "sizeLabel": "525 ml / 650 ml",
+      "caffeineLabel": "Contains caffeine (read bottle label)",
+      "ingredientsSummary": "Green tea, matcha, vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "綾鷹",
+          "meaning": "Ayataka"
+        },
+        {
+          "kanji": "抹茶",
+          "meaning": "Matcha added"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": true,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "note": "Brewed from leaf tea and matcha to mimic a kyusu teapot (slight natural cloudiness). Ayataka Koi Ryokucha uses twice the matcha."
+    },
+    {
+      "id": "ayataka-mineral",
+      "name": "Ayataka Mineral Green Tea",
+      "japaneseName": "綾鷹 ミネラル緑茶",
+      "maker": "Coca-Cola Japan",
+      "sizeLabel": "525 ml or 650 ml",
+      "caffeineLabel": "7 mg / 100 ml (~36.8 mg or ~45.5 mg)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Green tea, salt, yeast powder, vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "ミネラル緑茶",
+          "meaning": "Mineral green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": false,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "ayataka-mineral-650",
+      "note": "Lower-caffeine Japanese mineral green tea variant — look specifically for ミネラル緑茶 on the bottle."
+    },
+    {
+      "id": "iyemon-green",
+      "name": "Iyemon Green Tea",
+      "japaneseName": "伊右衛門",
+      "maker": "Suntory",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "Contains caffeine (read bottle label)",
+      "ingredientsSummary": "Green tea (check label for seasonal/variant matcha)",
+      "kanjiBadges": [
+        {
+          "kanji": "伊右衛門",
+          "meaning": "Iyemon"
+        },
+        {
+          "kanji": "緑茶",
+          "meaning": "Green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "note": "One of Japan’s four ubiquitous konbini green teas, sold in standard, stronger 濃い (koi), roasted, and seasonal versions."
+    },
+    {
+      "id": "kirin-namacha",
+      "name": "Kirin Namacha",
+      "japaneseName": "キリン 生茶",
+      "maker": "Kirin",
+      "sizeLabel": "600 ml konbini / 555 ml vending",
+      "caffeineLabel": "10 mg / 100 ml (~60 mg / 600 ml)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Green tea, fresh tea leaf extract (Japan), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "生茶",
+          "meaning": "Fresh-leaf tea"
+        },
+        {
+          "kanji": "緑茶",
+          "meaning": "Green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "namacha",
+      "note": "Made with leaves frozen within 8 hours of picking plus finely milled kabusecha for a softer green finish."
+    },
+    {
+      "id": "namacha-caffeine-free",
+      "name": "Kirin Namacha Caffeine Free",
+      "japaneseName": "生茶 カフェインゼロ",
+      "maker": "Kirin",
+      "sizeLabel": "430 ml",
+      "caffeineLabel": "0 mg (labeled caffeine zero)",
+      "ingredientsSummary": "Green tea (decaffeinated extract), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "カフェインゼロ",
+          "meaning": "Caffeine zero"
+        },
+        {
+          "kanji": "生茶",
+          "meaning": "Namacha"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": true,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": false,
+      "soldColdStandardCap": true,
+      "note": "Unsweetened green tea flavor without caffeine — look for the prominent カフェインゼロ band."
+    },
+    {
+      "id": "oi-ocha-caffeine-zero",
+      "name": "Oi Ocha Caffeine Zero",
+      "japaneseName": "お～いお茶 カフェインゼロ",
+      "maker": "Ito En",
+      "sizeLabel": "470 ml",
+      "caffeineLabel": "Listed 0 g (<1 mg / 100 ml)",
+      "ingredientsSummary": "Reduced-caffeine Japanese green tea, vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "カフェインゼロ",
+          "meaning": "Caffeine zero"
+        },
+        {
+          "kanji": "緑茶",
+          "meaning": "Green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": true,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": false,
+      "soldColdStandardCap": true,
+      "note": "Ito En lists 0 g when caffeine is below 0.001 g per 100 ml (<4.7 mg upper bound across the 470 ml bottle)."
+    },
+    {
+      "id": "oi-ocha-hojicha",
+      "name": "Oi Ocha Hojicha",
+      "japaneseName": "お～いお茶 ほうじ茶",
+      "maker": "Ito En",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "13 mg / 100 ml (~78 mg / bottle)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Roasted green tea (Japan), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "ほうじ茶",
+          "meaning": "Roasted green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": true,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "hojicha",
+      "note": "Toasty roasted tea leaf — NOT caffeine-free. Lists the same 13 mg/100 ml as standard Oi Ocha green tea."
+    },
+    {
+      "id": "oi-ocha-genmaicha",
+      "name": "Oi Ocha Genmaicha",
+      "japaneseName": "お～いお茶 玄米茶",
+      "maker": "Ito En",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "5 mg / 100 ml (~30 mg / bottle)",
+      "priceLabel": "¥220",
+      "ingredientsSummary": "Toasted rice, green tea (Japan), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "玄米茶",
+          "meaning": "Brown rice green tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "genmaicha",
+      "note": "Lowest caffeine among standard green tea bottles because toasted rice replaces part of the tea leaf."
+    },
+    {
+      "id": "kenko-mineral-mugicha",
+      "name": "Kenko Mineral Mugicha",
+      "japaneseName": "健康ミネラルむぎ茶",
+      "maker": "Ito En",
+      "sizeLabel": "650 ml",
+      "caffeineLabel": "0 mg (naturally caffeine-free barley)",
+      "priceLabel": "¥180",
+      "ingredientsSummary": "Roasted barley, deep-sea water, malt, vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "むぎ茶",
+          "meaning": "Barley tea"
+        },
+        {
+          "kanji": "カフェインゼロ",
+          "meaning": "Zero caffeine"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": true,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "note": "Roasted barley grain infusion (not Camellia sinensis). The easiest 0 mg caffeine bottle to spot in every konbini."
+    },
+    {
+      "id": "pokka-sanpin",
+      "name": "Okinawa Pokka Sanpin Tea",
+      "japaneseName": "沖縄ポッカ さんぴん茶",
+      "maker": "Pokka Sapporo",
+      "sizeLabel": "600 ml",
+      "caffeineLabel": "15 mg / 100 ml (~90 mg / bottle)",
+      "priceLabel": "¥200",
+      "ingredientsSummary": "Jasmine tea, vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "さんぴん茶",
+          "meaning": "Okinawan jasmine tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": false,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "sanpin",
+      "note": "Okinawa’s regional name for fragrant unsweetened jasmine tea, stocked across Naha vending machines and convenience stores."
+    },
+    {
+      "id": "ito-en-oolong",
+      "name": "Ito En Oolong Tea",
+      "japaneseName": "伊藤園 烏龍茶",
+      "maker": "Ito En",
+      "sizeLabel": "500 ml",
+      "caffeineLabel": "12 mg / 100 ml (~60 mg / bottle)",
+      "priceLabel": "¥200",
+      "ingredientsSummary": "Oolong tea (China), vitamin C",
+      "kanjiBadges": [
+        {
+          "kanji": "烏龍茶",
+          "meaning": "Oolong tea"
+        },
+        {
+          "kanji": "無糖",
+          "meaning": "Unsweetened"
+        }
+      ],
+      "unsweetened": true,
+      "caffeineFree": false,
+      "roasted": false,
+      "matchaAdded": false,
+      "soldHotOrangeCap": true,
+      "soldColdStandardCap": true,
+      "calculatorPresetId": "oolong",
+      "note": "Crisp, amber unsweetened oolong brewed from Chinese leaves — common in both cold cases and winter hot warmers."
+    }
+  ]
+}
