@@ -88,12 +88,15 @@ bun run verify  # Verifies JSON/CSV counts, PNG dimensions (1080x1920), and pdf-
 
 ---
 
-## Related Japanese Tea Resources
+## Companion Open-Data Suite & Interactive Tools (`CC-BY-4.0`)
 
-- **[Japanese Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide)** — Interactive filterable konbini bottle directory & caffeine breakdown.
-- **[Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)** — Paste or type any tea tin kanji, blend, ingredient line, or Reiwa date stamp.
-- **[Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)** — Quick browser practice before your trip.
-- **[Japanese Tea Kanji Anki Deck (`carrabre/japanese-tea-kanji-anki`)](https://github.com/carrabre/japanese-tea-kanji-anki)** — 91-card `.apkg` deck for supermarket pouches, regional seals, and tea styles.
+| Repository | Format & Deliverables | Interactive Companion |
+| :--- | :--- | :--- |
+| **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** *(this repo)* | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
+| **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** | Verified brewing, caffeine, cultivar & matcha latte CSV/JSON + printable kitchen cheat-sheet PNG & PDF | [Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Matcha Calculator](https://www.prefecturestea.com/matcha-ratio-calculator) |
+| **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
+| **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
+| **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) |
 
 ---
 
