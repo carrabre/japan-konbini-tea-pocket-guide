@@ -90,6 +90,9 @@ bun run verify  # Verifies JSON/CSV counts, PNG dimensions (1080x1920), and pdf-
 
 ## Companion Open-Data Suite & Interactive Tools (`CC-BY-4.0`)
 
+- **All 13 Free Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
+- **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
+
 | Repository | Format & Deliverables | Interactive Companion |
 | :--- | :--- | :--- |
 | **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** *(this repo)* | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
