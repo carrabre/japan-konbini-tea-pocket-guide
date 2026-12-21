@@ -113,6 +113,18 @@ function capIconSvg(x: number, y: number, color: string, isHot: boolean): string
 	`;
 }
 
+function vendingLabelIconSvg(x: number, y: number, color: string): string {
+	// Vending-machine temperature label (a printed strip, not a cap) with a cold mark below.
+	// Cold bottles have no cap color of their own, so the cold cue is the blue つめた〜い label.
+	return `
+		<rect x="${x}" y="${y + 2}" width="44" height="20" rx="3" fill="${color}"/>
+		<line x1="${x + 9}" y1="${y + 12}" x2="${x + 35}" y2="${y + 12}" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5,4.4"/>
+		<circle cx="${x + 22}" cy="${y + 34}" r="6" fill="none" stroke="${color}" stroke-width="2"/>
+		<line x1="${x + 22}" y1="${y + 26}" x2="${x + 22}" y2="${y + 42}" stroke="${color}" stroke-width="1.8"/>
+		<line x1="${x + 14}" y1="${y + 34}" x2="${x + 30}" y2="${y + 34}" stroke="${color}" stroke-width="1.8"/>
+	`;
+}
+
 // ============================================================================
 // 1. LOCK-SCREEN CHEAT SHEET (1080 x 1920)
 // ============================================================================
@@ -386,7 +398,7 @@ function buildLockscreenSvg(): string {
 		<!-- MASTHEAD (y = 356..466) -->
 		<text x="${M}" y="376" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${C.leaf}" letter-spacing="2.2">PREFECTURES  ·  KONBINI &amp; VENDING CHEAT SHEET</text>
 		<text x="${M}" y="424" font-family="${FONT_SERIF}" font-size="40" font-weight="700" fill="${C.ink}">Japanese Bottled Tea Guide</text>
-		<text x="${M}" y="454" font-family="${FONT_SANS}" font-size="16.5" fill="${C.muted}">Decode PET bottle kanji, cap temperatures &amp; caffeine in seconds</text>
+		<text x="${M}" y="454" font-family="${FONT_SANS}" font-size="16.5" fill="${C.muted}">Decode PET bottle kanji, hot or cold cues &amp; caffeine in seconds</text>
 
 		<!-- Architectural Hanko / Editorial Mark -->
 		<rect x="${W - M - 116}" y="362" width="116" height="86" fill="${C.card}" stroke="${C.moss}" stroke-width="1.8"/>
@@ -399,21 +411,21 @@ function buildLockscreenSvg(): string {
 		<line x1="${M + 224}" y1="493" x2="${W - M}" y2="493" stroke="${C.border}" stroke-width="1"/>
 		${badgeCards.join("")}
 
-		<!-- SECTION 02: CAP COLOR & VENDING CUE (y = 882..998) -->
-		<text x="${M}" y="896" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${C.moss}" letter-spacing="1.8">02  VENDING &amp; WARMER CAP CUE</text>
-		<line x1="${M + 292}" y1="891" x2="${W - M}" y2="891" stroke="${C.border}" stroke-width="1"/>
+		<!-- SECTION 02: HOT & COLD CUES (y = 882..998) -->
+		<text x="${M}" y="896" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${C.moss}" letter-spacing="1.8">02  HOT &amp; COLD CUES</text>
+		<line x1="${M + 206}" y1="891" x2="${W - M}" y2="891" stroke="${C.border}" stroke-width="1"/>
 
 		<!-- Hot Orange Cap Card -->
 		<rect x="${M}" y="910" width="${wideW}" height="88" fill="${C.hotWash}" stroke="${C.hotBorder}" stroke-width="1.3"/>
 		${capIconSvg(M + 20, 932, C.hotFill, true)}
 		<text x="${M + 82}" y="944" font-family="${FONT_SANS}" font-size="20" font-weight="700" fill="${C.hotText}">HOT  ·  Orange Cap</text>
-		<text x="${M + 82}" y="972" font-family="${FONT_SANS}" font-size="14.5" fill="${C.inkSoft}">Red button あったか〜い · Hot warmer (~55°C)</text>
+		<text x="${M + 82}" y="972" font-family="${FONT_SANS}" font-size="14.5" fill="${C.inkSoft}">Heated case · Red あったか〜い label (~55°C)</text>
 
-		<!-- Cold Blue/Clear Cap Card -->
+		<!-- Cold Vending Label Card (cold bottles have no cap color of their own) -->
 		<rect x="${M + wideW + 16}" y="910" width="${wideW}" height="88" fill="${C.coldWash}" stroke="${C.coldBorder}" stroke-width="1.3"/>
-		${capIconSvg(M + wideW + 36, 932, C.coldFill, false)}
-		<text x="${M + wideW + 98}" y="944" font-family="${FONT_SANS}" font-size="20" font-weight="700" fill="${C.coldText}">COLD  ·  Blue / Clear Cap</text>
-		<text x="${M + wideW + 98}" y="972" font-family="${FONT_SANS}" font-size="14.5" fill="${C.inkSoft}">Blue button つめた〜い · Cold case year-round</text>
+		${vendingLabelIconSvg(M + wideW + 36, 932, C.coldFill)}
+		<text x="${M + wideW + 98}" y="944" font-family="${FONT_SANS}" font-size="20" font-weight="700" fill="${C.coldText}">COLD  ·  Blue つめた〜い Label</text>
+		<text x="${M + wideW + 98}" y="972" font-family="${FONT_SANS}" font-size="14.5" fill="${C.inkSoft}">Vending machines · Cap color varies by brand</text>
 
 		<!-- SECTION 03: TOP 8 VERIFIED BOTTLES -->
 		<text x="${M}" y="1030" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${C.moss}" letter-spacing="1.8">03  TOP 8 VERIFIED KONBINI BOTTLES (ALL UNSWEETENED · 無糖)</text>
@@ -547,7 +559,7 @@ function buildPocketCardSvg(): string {
 		<!-- MASTHEAD (y = 32..114) -->
 		<text x="${M}" y="50" font-family="${FONT_SANS}" font-size="10" font-weight="700" fill="${C.leaf}" letter-spacing="1.8">PREFECTURES  ·  PRINTABLE 1-PAGE POCKET REFERENCE</text>
 		<text x="${M}" y="84" font-family="${FONT_SERIF}" font-size="29" font-weight="700" fill="${C.ink}">Japan Konbini &amp; Vending Tea Pocket Card</text>
-		<text x="${M}" y="106" font-family="${FONT_SANS}" font-size="11" fill="${C.muted}">Decode bottle kanji, cap temperatures &amp; verified caffeine per bottle (all 13 bottles below are unsweetened · 無糖)</text>
+		<text x="${M}" y="106" font-family="${FONT_SANS}" font-size="11" fill="${C.muted}">Decode bottle kanji, hot or cold cues &amp; verified caffeine per bottle (all 13 bottles below are unsweetened · 無糖)</text>
 
 		<!-- Editorial Hanko -->
 		<rect x="${VW - M - 84}" y="38" width="84" height="66" fill="${C.card}" stroke="${C.moss}" stroke-width="1.3"/>
@@ -562,23 +574,23 @@ function buildPocketCardSvg(): string {
 		<line x1="${M + 210}" y1="134" x2="${M + leftW}" y2="134" stroke="${C.border}" stroke-width="0.8"/>
 		${badgeGridSvg}
 
-		<!-- RIGHT COLUMN: 02 CAP CUES & 03 QUICK PICKER -->
-		<text x="${rightX}" y="138" font-family="${FONT_SANS}" font-size="10.5" font-weight="700" fill="${C.moss}" letter-spacing="1.4">02  VENDING CAP CUE</text>
-		<line x1="${rightX + 166}" y1="134" x2="${VW - M}" y2="134" stroke="${C.border}" stroke-width="0.8"/>
+		<!-- RIGHT COLUMN: 02 HOT & COLD CUES & 03 QUICK PICKER -->
+		<text x="${rightX}" y="138" font-family="${FONT_SANS}" font-size="10.5" font-weight="700" fill="${C.moss}" letter-spacing="1.4">02  HOT &amp; COLD CUES</text>
+		<line x1="${rightX + 160}" y1="134" x2="${VW - M}" y2="134" stroke="${C.border}" stroke-width="0.8"/>
 
 		<!-- Hot Card -->
 		<rect x="${rightX}" y="148" width="${rightW}" height="74" fill="${C.hotWash}" stroke="${C.hotBorder}" stroke-width="1"/>
 		${capIconSvg(rightX + 14, 164, C.hotFill, true)}
 		<text x="${rightX + 68}" y="176" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${C.hotText}">HOT · Orange Cap</text>
-		<text x="${rightX + 68}" y="195" font-family="${FONT_SANS}" font-size="10.5" fill="${C.inkSoft}">Red button: あったか〜い</text>
-		<text x="${rightX + 68}" y="211" font-family="${FONT_SANS}" font-size="10" fill="${C.muted}">Konbini warmers (~55°C)</text>
+		<text x="${rightX + 68}" y="195" font-family="${FONT_SANS}" font-size="10.5" fill="${C.inkSoft}">Red label: あったか〜い</text>
+		<text x="${rightX + 68}" y="211" font-family="${FONT_SANS}" font-size="10" fill="${C.muted}">Heated case · Vending about 55°C</text>
 
 		<!-- Cold Card -->
 		<rect x="${rightX}" y="230" width="${rightW}" height="74" fill="${C.coldWash}" stroke="${C.coldBorder}" stroke-width="1"/>
-		${capIconSvg(rightX + 14, 246, C.coldFill, false)}
-		<text x="${rightX + 68}" y="258" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${C.coldText}">COLD · Blue / Clear Cap</text>
-		<text x="${rightX + 68}" y="277" font-family="${FONT_SANS}" font-size="10.5" fill="${C.inkSoft}">Blue button: つめた〜い</text>
-		<text x="${rightX + 68}" y="293" font-family="${FONT_SANS}" font-size="10" fill="${C.muted}">Chilled case year-round</text>
+		${vendingLabelIconSvg(rightX + 14, 246, C.coldFill)}
+		<text x="${rightX + 68}" y="258" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${C.coldText}">COLD · Blue Label</text>
+		<text x="${rightX + 68}" y="277" font-family="${FONT_SANS}" font-size="10.5" fill="${C.inkSoft}">On vending machines: つめた〜い</text>
+		<text x="${rightX + 68}" y="293" font-family="${FONT_SANS}" font-size="10" fill="${C.muted}">Cap color varies by brand</text>
 
 		<!-- 03 Quick Picker Box -->
 		<text x="${rightX}" y="326" font-family="${FONT_SANS}" font-size="10.5" font-weight="700" fill="${C.moss}" letter-spacing="1.4">03  QUICK GRAB CHEAT</text>
@@ -675,7 +687,7 @@ async function main() {
 	pdfDoc.setTitle("Japan Konbini & Vending Tea Pocket Card");
 	pdfDoc.setAuthor("Prefectures Tea (prefecturestea.com)");
 	pdfDoc.setSubject(
-		"Printable 1-page pocket reference for reading Japanese konbini PET bottle tea kanji, cap temperatures, and verified caffeine content.",
+		"Printable 1-page pocket reference for reading Japanese konbini PET bottle tea kanji, hot and cold cues, and verified caffeine content.",
 	);
 	pdfDoc.setKeywords([
 		"japan travel",

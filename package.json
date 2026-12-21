@@ -1,6 +1,6 @@
 {
   "name": "japan-konbini-tea-pocket-guide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Phone lock-screen cheat sheet, 1-page printable pocket card PDF, and verified JSON/CSV dataset for decoding Japanese konbini and vending-machine bottled teas.",
   "license": "CC-BY-4.0",
   "type": "module",

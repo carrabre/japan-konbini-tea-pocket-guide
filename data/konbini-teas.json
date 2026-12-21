@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "license": "CC-BY-4.0",
   "sourceUrl": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide",
   "relatedTools": {
@@ -12,14 +12,26 @@
   "vendingCapCues": {
     "hot": {
       "capColor": "Orange cap",
-      "vendingButton": "Red / Orange button (あったか〜い)",
-      "note": "Heated PET bottles in konbini warmers & vending machines (~55°C)."
+      "vendingButton": "Red label (あったか〜い)",
+      "note": "An orange cap marks a PET bottle made for heated sale. Find these in konbini heated cases and under the red あったか〜い label on vending machines, where warm drinks are generally kept at around 55°C."
     },
     "cold": {
-      "capColor": "Blue / Clear / White / Green cap",
-      "vendingButton": "Blue button (つめた〜い)",
-      "note": "Chilled PET bottles in cold cases & vending machines year-round."
-    }
+      "capColor": "No set color (the brand's regular cap)",
+      "vendingButton": "Blue label (つめた〜い)",
+      "note": "Chilled PET bottles in cold cases & vending machines year-round. Cap color does not mark a cold bottle, and a regular cap does not prove one: Suntory does not use orange on bottles sold both cold and hot."
+    },
+    "sources": [
+      {
+        "claim": "An orange cap identifies a hot-only PET bottle that can be sold heated; Suntory does not use orange on products for both cold and hot sale.",
+        "name": "Suntory Customer Center FAQ",
+        "url": "https://www.suntory.co.jp/customer/faq/001965.html"
+      },
+      {
+        "claim": "Vending machines are generally set to around 55°C for warm drinks and around 5°C for cold drinks.",
+        "name": "Japan Vending System Manufacturers Association, quoted by Otona Answer (2021-12-06)",
+        "url": "https://otonanswer.jp/post/101672/"
+      }
+    ]
   },
   "filterOptions": [
     {

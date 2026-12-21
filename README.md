@@ -4,7 +4,7 @@
 [![Bottles: 13 Verified](https://img.shields.io/badge/bottles-13%20verified%20PET%20teas-48663b)](#verified-konbini-bottles)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-informational)](LICENSE)
 
-A crisp, offline-ready cheat sheet for reading Japanese convenience store (7-Eleven, Lawson, FamilyMart) and vending-machine PET tea bottles in seconds — spot **unsweetened (`無糖`)**, **caffeine-free (`カフェインゼロ` / `麦茶`)**, **strong (`濃茶`)**, **roasted (`ほうじ茶`)**, and **hot orange cap vs. cold blue/clear cap** bottles without guessing.
+A crisp, offline-ready cheat sheet for reading Japanese convenience store (7-Eleven, Lawson, FamilyMart) and vending-machine PET tea bottles in seconds — spot **unsweetened (`無糖`)**, **caffeine-free (`カフェインゼロ` / `麦茶`)**, **strong (`濃茶`)**, **roasted (`ほうじ茶`)**, and **hot orange-cap bottles and the red and blue vending labels** without guessing.
 
 - **Phone Lock-Screen Cheat Sheet (`1080×1920` PNG, top clock safe-zone):** [`japan-konbini-tea-lockscreen.png`](https://github.com/carrabre/japan-konbini-tea-pocket-guide/releases/latest/download/japan-konbini-tea-lockscreen.png)
 - **1-Page Printable Pocket Card (US Letter PDF, center-fold friendly):** [`japan-konbini-tea-pocket-card.pdf`](https://github.com/carrabre/japan-konbini-tea-pocket-guide/releases/latest/download/japan-konbini-tea-pocket-card.pdf)
@@ -40,10 +40,13 @@ Designed with a clean top safe-zone (`y: 0–340 px`) for the iPhone/Android loc
 
 ---
 
-## Hot vs. Cold Cap & Vending Cue
+## Hot & Cold Cues: Orange Cap and Vending Labels
 
-- **HOT — Orange Cap (`あったか〜い`, red/orange vending button):** Heated PET bottles in konbini warmers and street vending machines (~55°C), widely stocked in cooler months.
-- **COLD — Blue / Clear / Standard Cap (`つめた〜い`, blue vending button):** Chilled PET bottles in cold cases and vending machines year-round.
+- **HOT — Orange Cap (`あったか〜い`, red vending label):** An orange cap marks a PET bottle made for heated sale. Find these in the konbini heated case and under the red `あったか〜い` label on vending machines, where warm drinks are generally kept at around 55°C.
+- **COLD — Blue Vending Label (`つめた〜い`):** Cold bottles have no cap color of their own; they keep the brand's regular cap. On vending machines the blue `つめた〜い` label marks cold drinks, and in a konbini they sit in the refrigerated case year-round.
+- **A regular cap does not prove a bottle is cold:** Suntory, for one, does not use orange on bottles sold both cold and hot, so go by the heated case or the red label.
+
+Sources: [Suntory Customer Center FAQ on orange caps](https://www.suntory.co.jp/customer/faq/001965.html) · [Japan Vending System Manufacturers Association on vending temperatures, quoted by Otona Answer](https://otonanswer.jp/post/101672/)
 
 ---
 
@@ -71,7 +74,7 @@ All 13 bottles below are verified **unsweetened (`無糖`)** and exported cleanl
 
 ## Machine-Readable Data
 
-- [`data/konbini-teas.json`](data/konbini-teas.json) — Structured JSON with all 13 verified bottles, 7 kanji badges, cap cues, and source references.
+- [`data/konbini-teas.json`](data/konbini-teas.json) — Structured JSON with all 13 verified bottles, 7 kanji badges, hot and cold cues, and source references.
 - [`data/konbini-teas.csv`](data/konbini-teas.csv) — UTF-8 (BOM) RFC 4180 CSV ready for Excel, Google Sheets, Notion, or travel notes.
 
 ---
