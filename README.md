@@ -114,9 +114,3 @@ bun run verify  # Verifies JSON/CSV counts, PNG dimensions (1080x1920), and pdf-
 ## License
 
 Released under **[Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE)**. You are free to share, print, and adapt these guides with attribution to [Prefectures Tea](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide).
-
----
-
-## Taste Single-Prefecture Japanese Tea
-
-Maintained by [Prefectures Tea](https://www.prefecturestea.com). Compare deep-steamed Fukuoka sencha and Miyazaki Nichinan-Midori side by side with our [Japanese Tea Samplers & Starter Kits](https://www.prefecturestea.com/japanese-tea-sampler) (standard US shipping included), or request café/restaurant trade pricing on our [Wholesale Japanese Green Tea](https://www.prefecturestea.com/wholesale) desk.
