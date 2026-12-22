@@ -1,0 +1,37 @@
+{
+  "profile": "tabular-data-package",
+  "name": "japan-konbini-tea-pocket-guide",
+  "title": "Japan Konbini & Vending Machine Bottled Tea Open Dataset",
+  "description": "13 verified Japanese convenience store (konbini) and vending machine bottled teas with kanji badges, caffeine labels, unsweetened flags, makers, and Japanese names.",
+  "homepage": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prefectures Tea Japanese Bottled Tea Guide",
+      "path": "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide"
+    }
+  ],
+  "resources": [
+    {
+      "name": "konbini-teas-csv",
+      "path": "data/konbini-teas.csv",
+      "title": "13 verified Japanese PET bottled teas with kanji badges and caffeine labels",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "konbini-teas-json",
+      "path": "data/konbini-teas.json",
+      "title": "Structured JSON dataset of 13 Japanese konbini and vending machine bottled teas",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

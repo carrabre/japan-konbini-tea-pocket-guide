@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Japan Konbini & Vending Machine Bottled Tea Open Dataset & Pocket Guide"
+message: "If you use this Japanese bottled tea dataset, kanji decoding guide, or lock-screen reference, please cite Prefectures Tea."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/japan-konbini-tea-pocket-guide"
+url: "https://www.prefecturestea.com/learn/japanese-bottled-tea-guide"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+keywords:
+  - japan-travel
+  - konbini
+  - japanese-tea
+  - bottled-tea
+  - kanji
+  - caffeine
+  - green-tea
+  - open-data
