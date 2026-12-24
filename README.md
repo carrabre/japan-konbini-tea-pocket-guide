@@ -13,6 +13,7 @@ A crisp, offline-ready cheat sheet for reading Japanese convenience store (7-Ele
 - **Practice Label Kanji:** [Daily Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - **Study Offline with Anki (91 Cards):** [`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)
 - **Plan the Rest of the Trip:** [Japan Tea Travel Guide](https://www.prefecturestea.com/japan-tea-travel-guide)
+- **2027 Japan Travel & Konbini Companion Tools:** [Japan 1% Food Tax Guide (2027)](https://www.prefecturestea.com/japan-food-tax-1-percent-2027) · [Bring Back From Japan Customs Checker](https://www.prefecturestea.com/bring-back-from-japan) · [All Japan Travel Tools](https://www.prefecturestea.com/japan-travel-tools)
 - **Convert a Best-Before Stamp or Reiwa Year:** [Japanese Expiration Date & Reiwa Year Converter](https://www.prefecturestea.com/japanese-tea-expiration-calculator)
 
 ---
